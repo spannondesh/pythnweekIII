@@ -1,0 +1,14 @@
+#This week III ASSIGNMENT ON PTHON PROGRAMMING
+def calculate_discount(price,discount):
+    new_price=price*(100-discount)*0.01
+    return(new_price)
+#The user to enter both price and discount
+x=int(input("enter price here:"))
+y=int(input("enter the discount here:"))
+
+#what is to be printed finally
+
+if y>=20:
+    print("The new price after discount is :",calculate_discount(x,y))
+else:
+    print("The price is :",x)
